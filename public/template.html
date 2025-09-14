@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" style="box-sizing: border-box;">
+  <head style="box-sizing: border-box;">
+    <meta charset="UTF-8" style="box-sizing: border-box;">
+    
+    <title style="box-sizing: border-box;">Prescriptionss</title>
+    
+  </head>
+  <body style="box-sizing: border-box;margin: 0;padding: 0;font-size: 32px;display: inline;">
+    <div class="out-container" style="box-sizing: border-box;width: 100rem;height: 141.4213rem;position: relative;border: 7px double black;padding: 3rem 2.5em 1.5em 2.5em;">
+      <div class="banner" style="box-sizing: border-box;text-align: center;margin-bottom: 2rem;">
+        <h1 class="h1" style="box-sizing: border-box;display: block;font-size: 3em;margin-top: 0.67em;margin-bottom: 0.67em;margin-left: 0;margin-right: 0;font-weight: bold;">ESIC Model Hospital</h1>
+        <p class="address" style="box-sizing: border-box;font-size: unset; margin-top: -2em;">
+        ESI Hospital, <br style="box-sizing: border-box;">Peenya, 1st stage, near FTI, Industrial Area
+        </p>
+        <h3 class="h3" style="box-sizing: border-box;display: block;font-size: 1.5em;font-weight: bold;margin-top: 1em;margin-bottom: 1em;margin-left: 0;margin-right: 0;">Out-Patient Prescription</h3>
+      </div>
+      <hr style="box-sizing: border-box;">
+      <div class="details" style="box-sizing: border-box;width: 100vw;display: flex;">
+        <div class="patient-details" style="box-sizing: border-box;max-width: calc((var(--width) - 10rem)/2);">
+          <div style="display: flex; flex-direction: row; gap: 4px; margin-top: 1.7em;">
+            <strong style="box-sizing: border-box; font-size: 1.5em;">Patient Name:</strong>
+            <p style="box-sizing: border-box;font-size: 1.5em; max-width: 40%; margin: 0; padding: 0;"> {{patientName}}</p>
+          </div>
+          <p style="box-sizing: border-box;font-size: 1.5em;"><strong style="box-sizing: border-box;">Age:</strong> {{patientAge}}</p>
+          <div style="display: flex; flex-direction: row; gap: 4px;">
+            <strong style="box-sizing: border-box; font-size: 1.5em; display: inline;">Address:</strong>
+            <p style="box-sizing: border-box;font-size: 1.5em;max-width: 40%;margin-top: -0.01rem;"> {{patientAddress}}</p>
+          </div>
+        </div>
+        <div class="vr" style="box-sizing: border-box;border-left: 4px ridge gray;height: 256px;position: absolute;right: 50%;"></div>
+        <div class="doctor-details" style="box-sizing: border-box;position: absolute;max-width: calc((var(--width) - 10rem)/2);right: 6rem;overflow-x: hidden;overflow-wrap: break-word;">
+          <p style="box-sizing: border-box;font-size: 1.5em;"><strong style="box-sizing: border-box;">Doctor Name:</strong> {{doctorName}}</p>
+          <p style="box-sizing: border-box;font-size: 1.5em;"><strong style="box-sizing: border-box;">Phone Number:</strong> {{doctorNumber}}</p>
+          <p style="box-sizing: border-box;font-size: 1.5em;"><strong style="box-sizing: border-box;">Date:</strong> {{date}}</p>
+        </div>
+      </div>
+      <br style="box-sizing: border-box;">
+      <br style="box-sizing: border-box;">
+      <div style="display: flex; flex-direction: row; gap: 4px; margin-top: 128px;">
+        <p class="diagnosis" style="box-sizing: border-box;font-size: 1.75em;"><h3 style="display: inline;box-sizing: border-box;font-size: 1.75em; font-weight: bold;" class="diagnosis">Diagnosis: </h3></p>
+        <p style="font-size: 1.75em; margin-bottom: -1rem;">{{diagnosis}}</p>
+      </div>
+      <br style="box-sizing: border-box;">
+      <img src="https://static.vecteezy.com/system/resources/previews/007/655/137/non_2x/rx-prescription-symbol-medical-design-black-color-vector.jpg" alt="Rx" height="128px" width="128px" class="rx-img" style="box-sizing: border-box;margin-left: -30px;height: 128px;width: 128px;">
+      <br style="box-sizing: border-box;">
+      <table class="med-table" style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;font-size: 28px;min-width: 1508px;max-width: 1427.4px;">
+        <tr style="box-sizing: border-box;">
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Sl No</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Drug / Generic Name</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Dosage</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Frequency</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Duration</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Quantity</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Route</th>
+          <th style="box-sizing: border-box;border: 1px solid black;border-collapse: collapse;padding: 1rem;width: initial;text-align: center;overflow-wrap: ;">Remarks</th>
+        </tr>
+        {{table}}
+      </table>
+      <div class="credentials" style="box-sizing: border-box;position: relative;margin-top: 36rem;display: flex;justify-content: flex-end;">
+        <hr style="position: absolute;right: 0;width: 36rem;box-sizing: border-box;">
+        <div class="a" style="box-sizing: border-box;margin-top: 3rem;width: 36rem;text-align: center; font-size: 1.5em;">
+          Sign <br style="box-sizing: border-box; font-size: 1.5em;"> {{doctorName}}
+          <br style="box-sizing: border-box; font-size: 1.5em;"> {{registerNumber}}
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

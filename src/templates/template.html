@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="template.css" />
+    <title>Prescriptionss</title>
+    <style>
+:root {
+  --width: 100rem;
+  --height: 141.4213rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-size: 32px;
+      display: inline;
+    }
+    
+    p {
+      font-size: 1.5em;
+    }
+
+    .h1 {
+      display: block;
+      font-size: 3em; /* Twice the size of the parent element's font size */
+      margin-top: 0.67em;
+      margin-bottom: 0.67em;
+      margin-left: 0;
+      margin-right: 0;
+      font-weight: bold;
+    }
+
+    .h3 {
+      display: block;
+      font-size: 1.17em;
+      font-weight: bold;
+      margin-top: 1em;
+      margin-bottom: 1em;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    
+    .diagnosis {
+      font-size: 1.75em;;
+    }
+
+    .address {
+      font-size: unset;
+    }
+
+    .screen {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+
+    .out-container {
+      width: var(--width);
+      height: var(--height);
+      position: relative;
+      border: 7px double black;
+      padding: 3rem 2.5em 1.5em 2.5em;
+    }
+
+    .banner {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .details {
+      width: 100vw;
+      display: flex;
+    }
+
+    .doctor-details {
+      position: absolute;
+      max-width: calc((var(--width) - 10rem)/2);
+      right: 6rem;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
+    }
+
+    .vr {
+      border-left: 4px ridge gray;
+      height: 256px;
+      position: absolute;
+      right: 50%;
+    }
+
+    .patient-details {
+      max-width: calc((var(--width) - 10rem)/2);
+    }
+
+    .rx-img {
+      margin-left: -30px;
+      height: 128px;
+      width: 128px;
+    }
+
+    .med-table {
+      max-width: 1427.4px;
+    }
+
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 1rem;
+    }
+
+    table {
+      font-size: 28px;
+      min-width: 1508px;
+      max-width: 1508px;
+    }
+
+    th {
+      width: initial;
+      text-align: center;
+      overflow-wrap: ;
+    }
+
+    td {
+      word-wrap: normal;
+    }
+
+    table th:nth-child(1),
+    table td:nth-child(1),
+    table th:nth-child(3),
+    table td:nth-child(3),
+    table th:nth-child(4),
+    table td:nth-child(4),
+    table th:nth-child(5),
+    table td:nth-child(5),
+    table th:nth-child(6),
+    table td:nth-child(6),
+    table th:nth-child(8),
+    table td:nth-child(8)
+    {
+      text-align: center;
+    }
+
+
+    .credentials {
+      position: relative;
+      margin-top: 36rem;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .a {
+      margin-top: 3rem;
+      width: 36rem;
+      text-align: center;
+    }
+    </style>
+  </head>
+  <body>
+    <div class="out-container">
+      <div class="banner">
+        <h1 class="h1">ESIC Model Hospital</h1>
+        <p class="address">
+        ESI Hospital, <br />Peenya, 1st stage, near FTI, Industrial Area
+        </p>
+        <h3 class="h3">Out-Patient Prescription</h3>
+      </div>
+      <hr />
+      <div class="details">
+        <div class="patient-details">
+          <p><strong>Patient Name:</strong> {{patientName}}</p>
+          <p><strong>Age:</strong> {{patientAge}}</p>
+          <p><strong>Address:</strong> {{patientAddress}}</p>
+        </div>
+        <div class="vr"></div>
+        <div class="doctor-details">
+          <p><strong>Doctor Name:</strong> {{doctorName}}</p>
+          <p><strong>Phone Number:</strong> {{doctornumber}}</p>
+          <p><strong>Date:</strong> {{date}}</p>
+        </div>
+      </div>
+      <br />
+      <br />
+      <p class="diagnosis"><h3 style="display: inline;" class="diagnosis">Diagnosis: </h3>{{diagnosis}}</p>
+      <br />
+      <img
+          src="https://static.vecteezy.com/system/resources/previews/007/655/137/non_2x/rx-prescription-symbol-medical-design-black-color-vector.jpg"
+          alt="Rx"
+          height="128px"
+          width="128px"
+          class="rx-img"
+          />
+      <br />
+      <table class="med-table">
+        <tr>
+          <th>Sl No</th>
+          <th>Drug / Generic Name</th>
+          <th>Dosage</th>
+          <th>Frequency</th>
+          <th>Duration</th>
+          <th>Quantity</th>
+          <th>Route</th>
+          <th>Remarks</th>
+        </tr>
+        {{table}}
+      </table>
+      <div class="credentials">
+        <hr style="position: absolute; right: 0; width: 36rem" />
+        <div class="a">
+          Sign <br> {{doctorName}}
+          <br> {{registerNumber}}
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
